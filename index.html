@@ -19,29 +19,38 @@
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/main.css">
 
-  <meta name="theme-color" content="#fafafa">
+  <meta name="theme-color" content="#0b120e">
 </head>
 
 <body>
   <!-- Place your site's HTML here -->
   <div class="site-wrapper">
     <header>
-      <span>LOGO</span>
-      <nav>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Work</a>
-        <a href="#">Contact</a>
+      <a class="brand" href="./index.html#home">LOGO</a>
+      <nav aria-label="Main navigation">
+        <a href="./index.html#home" aria-current="page">Home</a>
+        <a href="./index.html#work">Work</a>
+        <a href="./project-item-1.html#project">Project 1</a>
       </nav>
     </header>
-    <main>
-      <h1>Work</h1>
+    <main id="home">
+      <h1>Here is My Work for Web Design!</h1>
       <h2 class="visually-hidden">Gallery</h2>
-      <div class="work-container">
+      <section class="work-container" id="work" aria-label="Selected projects">
         <a class="work-item" href="./project-item-1.html">
           <img src="./img/giz2.jpg" alt="">
-          <h3>PROJECT 1 - </h3>
+          <h3>Project 1 - Basic WebPage</h3>
           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+        </a>
+        <a class="work-item" href="./project-item-1.html">
+          <img src="./img/giz2.jpg" alt="">
+          <h3>Project 2 - Responsive Design Site</h3>
+          <p>This is a site that includes all the necessary responsive design elements for normal user experience.</p>
+        </a>
+        <a class="work-item" href="./project-item-1.html">
+          <img src="./img/giz2.jpg" alt="">
+          <h3>Project 3 - Interactive Webpage</h3>
+          <p>This is a creative display of art using code as its medium, that showcases interactive elements within the canvas that makes it interesting for the user</p>
         </a>
         <a class="work-item" href="./project-item-1.html">
           <img src="./img/giz2.jpg" alt="">
@@ -53,17 +62,7 @@
           <h3>Project Title</h3>
           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
         </a>
-        <a class="work-item" href="./project-item-1.html">
-          <img src="./img/giz2.jpg" alt="">
-          <h3>Project Title</h3>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
-        </a>
-        <a class="work-item" href="./project-item-1.html">
-          <img src="./img/giz2.jpg" alt="">
-          <h3>Project Title</h3>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
-        </a>
-      </div>
+      </section>
     </main>
     <footer>
       <p>&copy; 2026</p>

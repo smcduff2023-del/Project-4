@@ -23,37 +23,33 @@
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/main.css">
 
-  <meta name="theme-color" content="#fafafa">
+  <meta name="theme-color" content="#0b120e">
 </head>
 
 <body>
   <!-- Place your site's HTML here -->
   <div class="site-wrapper">
     <header>
-      <span>LOGO</span>
-      <nav>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Work</a>
-        <a href="#">Contact</a>
+      <a class="brand" href="./index.html#home">LOGO</a>
+      <nav aria-label="Main navigation">
+        <a href="./index.html#home">Home</a>
+        <a href="./index.html#work">Work</a>
+        <a href="./project-item-1.html#project" aria-current="page">Project 1</a>
       </nav>
     </header>
     <main>
-      <h1>Project Title</h1>
-      <h2 class="visually-hidden">Gallery</h2>
+      <h1 id="project">Project 1</h1>
       <div class="work-detail-container">
         <div class="work-detail-item">
           <img src="./img/giz2.jpg" alt="">
           <div class="work-detail-info">
-            <h3>Project Title</h3>
+            <h3>Project Details</h3>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
           </div>
 
         </div>
 
-        <h1>DELETE - PLACEHOLDER FOR CAROUSEL</h1>
-
-        <h2>Images</h2>
+        <h2 class="bubble-heading" id="project-images">Images</h2>
         <div class="work-detail-media">
           <img src="./img/giz2.jpg" alt="">
           <img src="./img/giz2.jpg" alt="">
@@ -155,7 +151,7 @@
       </p>
     </div>
     <div class="dialog_form_actions">
-      <a href="#" onclick="openDialog('dialog4', this)">link to help</a>
+      <button type="button" onclick="openDialog('dialog4', this)">Link to help</button>
       <button type="button" onclick="openDialog('dialog4', this)">accepting an alternative form</button>
       <button type="button" onclick="closeDialog(this)">Close</button>
     </div>
@@ -167,7 +163,7 @@
     <p id="dialog3_desc" class="dialog_desc">
       The address you provided has been added to your list of delivery addresses.
       It is ready for immediate use.
-      If you wish to remove it, you can do so from <a href="#" onclick="openDialog('dialog4', this)">your profile.</a>
+      If you wish to remove it, you can do so from <button class="inline-button" type="button" onclick="openDialog('dialog4', this)">your profile</button>.
     </p>
     <div class="dialog_form_actions">
       <button type="button" id="dialog3_close_btn" onclick="closeDialog(this)">OK</button>
