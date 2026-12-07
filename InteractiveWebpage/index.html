@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Car and Traffic Light</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Car and Traffic Light</h1>
+    <p>Green starts. Yellow slows down. Red stops.</p>
+
+    <div class="scene">
+      <button class="sun" id="sun" aria-label="Show sun rays" type="button">
+        <span class="sun-ray ray-top"></span>
+        <span class="sun-ray ray-bottom"></span>
+        <span class="sun-ray ray-left"></span>
+        <span class="sun-ray ray-right"></span>
+      </button>
+      <div class="cloud cloud-one"></div>
+      <div class="cloud cloud-two"></div>
+      <div class="ground"></div>
+
+      <div class="road">
+        <div class="road-line"></div>
+      </div>
+
+      <div class="car">
+        <div class="car-body"></div>
+        <div class="car-roof"></div>
+        <div class="window window-one"></div>
+        <div class="window window-two"></div>
+        <div class="wheel wheel-one"></div>
+        <div class="wheel wheel-two"></div>
+      </div>
+
+      <div class="pole"></div>
+      <div class="traffic-light">
+        <button class="light red" id="red" aria-label="Red: stop"></button>
+        <button class="light yellow" id="yellow" aria-label="Yellow: slow down"></button>
+        <button class="light green" id="green" aria-label="Green: go"></button>
+      </div>
+    </div>
+
+    <p id="status">Car stopped</p>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

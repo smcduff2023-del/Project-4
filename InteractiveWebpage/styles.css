@@ -1,0 +1,220 @@
+body {
+  margin: 0;
+  padding: 16px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #e9f4f4;
+  color: #203444;
+}
+
+.scene {
+  position: relative;
+  width: min(800px, 90vw);
+  aspect-ratio: 1;
+  margin: auto;
+  overflow: hidden;
+  background: #9cdef0;
+}
+
+.sun {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  width: 9%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #fff1ad;
+  cursor: pointer;
+}
+
+.sun-ray {
+  position: absolute;
+  display: none;
+  border-radius: 6px;
+  background: #ffdc7b;
+}
+
+.sun.shining .sun-ray {
+  display: block;
+}
+
+.ray-top,
+.ray-bottom {
+  left: 47%;
+  width: 6%;
+  height: 22%;
+}
+
+.ray-top {
+  top: -25%;
+}
+
+.ray-bottom {
+  bottom: -25%;
+}
+
+.ray-left,
+.ray-right {
+  top: 47%;
+  width: 22%;
+  height: 6%;
+}
+
+.ray-left {
+  left: -25%;
+}
+
+.ray-right {
+  right: -25%;
+}
+
+.cloud {
+  position: absolute;
+  width: 16%;
+  height: 5%;
+  border-radius: 30px;
+  background: white;
+}
+
+.cloud-one {
+  top: 25%;
+  left: 12%;
+}
+
+.cloud-two {
+  top: 17%;
+  left: 58%;
+}
+
+.ground {
+  position: absolute;
+  bottom: 22%;
+  width: 100%;
+  height: 13%;
+  background: #83c77b;
+}
+
+.road {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 22%;
+  background: #4a5965;
+}
+
+.road-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  border-top: 8px dashed #f8eab2;
+}
+
+.car {
+  position: absolute;
+  bottom: 12%;
+  left: 12%;
+  width: 58%;
+  height: 24%;
+}
+
+.car-body {
+  position: absolute;
+  bottom: 20%;
+  width: 100%;
+  height: 50%;
+  border-radius: 20px;
+  background: #f28a3c;
+}
+
+.car-roof {
+  position: absolute;
+  bottom: 55%;
+  left: 23%;
+  width: 52%;
+  height: 35%;
+  border-radius: 18px 18px 0 0;
+  background: #e97632;
+}
+
+.window {
+  position: absolute;
+  bottom: 62%;
+  width: 20%;
+  height: 22%;
+  background: #bcebf0;
+}
+
+.window-one {
+  left: 28%;
+}
+
+.window-two {
+  left: 53%;
+}
+
+.wheel {
+  position: absolute;
+  bottom: 0;
+  width: 18%;
+  aspect-ratio: 1;
+  border: 7px solid #26343d;
+  border-radius: 50%;
+  background: conic-gradient(#dce5df 0deg 45deg, #667980 45deg 90deg);
+}
+
+.wheel-one {
+  left: 15%;
+}
+
+.wheel-two {
+  right: 12%;
+}
+
+.pole {
+  position: absolute;
+  right: 11%;
+  bottom: 20%;
+  width: 2%;
+  height: 25%;
+  background: #46535c;
+}
+
+.traffic-light {
+  position: absolute;
+  top: 36%;
+  right: 7%;
+  width: 11%;
+  height: 29%;
+  padding: 5px 0;
+  background: #34464f;
+}
+
+.light {
+  display: block;
+  width: 52%;
+  aspect-ratio: 1;
+  margin: 6% auto;
+  padding: 0;
+  border: 2px solid #263840;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.red {
+  background: #e84e4b;
+}
+
+.yellow {
+  background: #f3be43;
+}
+
+.green {
+  background: #36c95c;
+}
+
+#status {
+  font-weight: bold;
+}
