@@ -166,6 +166,11 @@ footer p {
     margin: 1rem 1rem 0.5rem;
 }
 
+.work-item h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
 .work-item p {
     margin: 0 1rem 1.25rem;
     color: var(--color-muted);
